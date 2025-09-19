@@ -27,7 +27,7 @@ Remarque : l’image à traiter doit se trouver dans le 2éme HDU (Header Data U
 
 Exemple :
 make
-./shiftGPU fichier.fits 500 500 -1 -1 new_fichier.fits -shift
+./ShiftGPU fichier.fits 500 500 -1 -1 new_fichier.fits -shift
 
 Environnement de test :
 
